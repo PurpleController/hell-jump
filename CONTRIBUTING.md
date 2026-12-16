@@ -37,5 +37,5 @@ Hell Jump is made with Godot.
 3. Commit your changes
 4. Open a Pull Request to the PRs branch
 
-Pull requests may be reviewed before being merged into the project.
+Pull requests will be reviewed before being merged into the project.
 
