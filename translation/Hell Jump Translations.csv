@@ -2,27 +2,27 @@ keys,en_US,cs_CZ,en_UK,de_DE,es_ES
 PLAY_BUTTON,Play,Hrát,Play,Spielen,Jugar
 SETTINGS_BUTTON,Settings,Nastavení,Settings,Einstellungen,Ajustes
 CREDITS_BUTTON,Credits,Titulky,Credits,Credits,Créditos
-QUIT_BUTTON,Quit,Ukončit,Quit,Aufhören,Abandonar
+QUIT_BUTTON,Quit,Ukončit,Quit,Aufhören,Salir
 ACHIEVEMENTS_BUTTON,Achievements,Úspěchy,Achievements,Erfolge,Logros
 SETTINGS_TITLE,Settings,Nastavení,Settings,Einstellungen,Ajustes
 YES_BUTTON,Yes,Ano,Yes,Ja,Sí
 NO_BUTTON,No,Ne,No,NEIN,No
-RESET_BUTTON,Reset Progress,Resetovat,Reset Progress,Fortschritt zurücksetzen,Restablecer progreso
-NEXT_BUTTON,Next,Další,Next,Nächste,Próximo
-SKIP_SETUP_BUTTON,Skip This Setup,Přeskočit toto nastavení,Skip This Setup,Überspringen Sie dieses Setup,Saltar esta configuración
-SETUP_BUTTON,Setup Hell Jump,Nastavit Hell Jump,Setup Hell Jump,Höllensprung einrichten,Configurar salto infernal
-WELCOME_TEXT,Welcome to Hell Jump let's set Hell Jump up!,Vítejte v Hell Jumpu pojďme Hell Jump nastavit,Welcome to Hell Jump let's set Hell Jump up!,"Willkommen bei Hell Jump, lasst uns Hell Jump auf die Beine stellen!","Bienvenido a Hell Jump, ¡pongamos en marcha Hell Jump!"
-SFX_TEXT,SFX,SFX,SFX,SFX,efectos de sonido
+RESET_BUTTON,Reset Progress,Resetovat,Reset Progress,Fortschritt zurücksetzen,Restablecer el progreso
+NEXT_BUTTON,Next,Další,Next,Nächste,Siguiente
+SKIP_SETUP_BUTTON,Skip This Setup,Přeskočit toto nastavení,Skip This Setup,Überspringen Sie dieses Setup,Omitir esta configuración
+SETUP_BUTTON,Setup Hell Jump,Nastavit Hell Jump,Setup Hell Jump,Höllensprung einrichten,Configurar Hell Jump
+WELCOME_TEXT,Welcome to Hell Jump let's set Hell Jump up!,Vítejte v Hell Jumpu pojďme Hell Jump nastavit,Welcome to Hell Jump let's set Hell Jump up!,"Willkommen bei Hell Jump, lasst uns Hell Jump auf die Beine stellen!",Bienvenido a Hell Jump. ¡Vamos a configurarlo!
+SFX_TEXT,SFX,SFX,SFX,SFX,Efectos de sonido
 MUSIC_TEXT,Music,Muzika,Music,Musik,Música
 VOLUME_TEXT,Volume,Hlasitost,Volume,Volumen,Volumen
 STEP2_TEXT,"Choose the settings that
 Appeal to you","Vybrete si nastavení
 Které vám vyhovuje","Choose the settings that
 Appeal to you","Wählen Sie die Einstellungen, die
-Appell an Sie","Elija la configuración que
-apelar a ti"
+Appell an Sie","Elige los ajustes que
+prefieras"
 LANGUAGE_TITLE,Language,Jazyk,Language,Sprache,Idioma
-VIDEO_TITLE,Video,Video,Video,Video,Video
+VIDEO_TITLE,Video,Video,Video,Video,Vídeo
 STEP3,"Choose how you want progression 
 (this cannot be changed later 
 Unless you reset your data)","Vyberte jak chcete vybrat průběh
@@ -31,19 +31,19 @@ Neresetujete hru)","Choose how you want progression
 (this cannot be changed later 
 Unless you reset your data)","Wählen Sie, wie Sie Fortschritte machen möchten 
 (Dies kann später nicht mehr geändert werden 
-Sofern Sie Ihre Daten nicht zurücksetzen)","Elige cómo quieres progresar 
-(esto no se puede cambiar más tarde 
-A menos que restablezcas tus datos)"
+Sofern Sie Ihre Daten nicht zurücksetzen)","Elige cómo quieres avanzar
+(esto no se podrá cambiar después
+a menos que restablezcas tus datos)"
 LV1_START,Start from level 1,Startovat z levelu 1,Start from level 1,Beginnen Sie mit Level 1,Empezar desde el nivel 1
-UNLOCK_ALL,Unlock all levels,Odemknout všechny levely,Unlock all levels,Schalte alle Level frei,Desbloquea todos los niveles
+UNLOCK_ALL,Unlock all levels,Odemknout všechny levely,Unlock all levels,Schalte alle Level frei,Desbloquear todos los niveles
 STEP4,"You are all set up!
 You can now go enjoy hell jump :D","Hell Jump je nastaven!
 Můžete si užít Hell Jump :D","You are all set up!
 You can now go enjoy hell jump :D","Sie sind bereit!
 Jetzt können Sie den Höllensprung genießen :D","¡Ya está todo listo!
-Ya puedes ir a disfrutar del Hell Jump :D"
-TIMETOPLAY,Time To Play!,Čas hrát,Time To Play!,Zeit zum Spielen!,¡Es hora de jugar!
-PRIVACYPOLICY,Privacy Policy,Osobní údaje,Privacy Policy,Datenschutzrichtlinie,política de privacidad
+Ya puedes disfrutar de Hell Jump :D"
+TIMETOPLAY,Time To Play!,Čas hrát,Time To Play!,Zeit zum Spielen!,¡Hora de jugar!
+PRIVACYPOLICY,Privacy Policy,Osobní údaje,Privacy Policy,Datenschutzrichtlinie,Política de privacidad
 PRIVACYPOLICYDESC,"Before playing Hell Jump read this privacy policy
 if you read through it click I agree or if you do not 
 Agree close the game and delete it","Než začnete hrát Hell Jump, přečtěte si 
@@ -53,16 +53,16 @@ zavřete hru a odstraňte ji.","Before playing Hell Jump read this privacy polic
 if you read through it click I agree or if you do not 
 Agree close the game and delete it","Bevor Sie Hell Jump spielen, lesen Sie diese Datenschutzrichtlinie
 Wenn Sie es durchlesen, klicken Sie auf „Ich stimme zu“ oder wenn Sie dies nicht tun 
-Stimmen Sie zu, schließen Sie das Spiel und löschen Sie es","Antes de jugar Hell Jump lee esta política de privacidad
-si lo lees haz clic en Acepto o si no lo haces 
-Aceptar cerrar el juego y borrarlo"
+Stimmen Sie zu, schließen Sie das Spiel und löschen Sie es","Antes de jugar a Hell Jump, lee esta política de privacidad.
+Si la has leído, pulsa «Acepto». Si no estás de acuerdo,
+cierra el juego y elimínalo."
 READ,"Read the 
 privacy policy",Přečíst zásady,"Read the 
 privacy policy","Lesen Sie die 
-Datenschutzrichtlinie","Lea el 
+Datenschutzrichtlinie","Lee la
 política de privacidad"
-AGREE,I agree,Souhlasím,I agree,Ich stimme zu,Estoy de acuerdo
-U_SURE,Are you sure?,Jste si jistí?,Are you sure?,Bist du sicher?,¿Está seguro?
+AGREE,I agree,Souhlasím,I agree,Ich stimme zu,Acepto
+U_SURE,Are you sure?,Jste si jistí?,Are you sure?,Bist du sicher?,¿Seguro?
 RESET_WARNING,"Do you really wanna reset your 
 progress? Your data will be gone 
 forever. And forever is a really really 
@@ -75,25 +75,25 @@ forever. And forever is a really really
 really long time (Your game will be closed)","Möchten Sie Ihr Gerät wirklich zurücksetzen? 
 Fortschritt? Ihre Daten werden verschwunden sein 
 für immer. Und für immer ist es wirklich wirklich 
-wirklich lange (Dein Spiel wird geschlossen)","¿Realmente quieres restablecer tu 
-progreso? Tus datos desaparecerán 
-para siempre. Y para siempre es realmente realmente 
-mucho tiempo (tu juego se cerrará)"
+wirklich lange (Dein Spiel wird geschlossen)","¿De verdad quieres restablecer tu
+progreso? Tus datos se perderán
+para siempre. Y para siempre es muchísimo,
+muchísimo tiempo. (El juego se cerrará)"
 DANGER_ZONE,Danger Zone,Nebezpečná zóna,Danger Zone,Gefahrenzone,Zona de peligro
 CAMPAIGN,Campaign mode,Kampaň,Campaign mode,Kampagnenmodus,Modo campaña
 COOP,Co-op mode,Kooperace,Co-op mode,Koop-Modus,Modo cooperativo
-BONUS,Bonus Levels,Bonusové levely,Bonus Levels,Bonuslevel,Niveles de bonificación
-COMINGSOON,Coming Soon!,Příjde brzy,Coming Soon!,Bald erhältlich!,¡Muy pronto!
-ARAMCZ,Hi i am the developer of this game,Ahoj já jsem vývojář této hry,Hi i am the developer of this game,"Hallo, ich bin der Entwickler dieses Spiels",hola soy el desarrollador de este juego
+BONUS,Bonus Levels,Bonusové levely,Bonus Levels,Bonuslevel,Niveles extra
+COMINGSOON,Coming Soon!,Příjde brzy,Coming Soon!,Bald erhältlich!,¡Próximamente!
+ARAMCZ,Hi i am the developer of this game,Ahoj já jsem vývojář této hry,Hi i am the developer of this game,"Hallo, ich bin der Entwickler dieses Spiels","Hola, soy el desarrollador de este juego"
 SELECT_CHAPTER,Chapter Select,Výběr kapitol,Chapter Select,Kapitelauswahl,Seleccionar capítulo
-THEHELL,The Hell,Peklo,The Hell,Die Hölle,el infierno
-DEEPHELL,The Deep Hell,Hluboké Peklo,The Deep Hell,Die tiefe Hölle,El infierno profundo
-LOSTHELL,The Lost Hell,Ztracené peklo,The Lost Hell,Die verlorene Hölle,El infierno perdido
-MIDDLEHEAVEN,Middle Heaven,Střední nebe,Middle Heaven,Mittlerer Himmel,Cielo Medio
+THEHELL,The Hell,Peklo,The Hell,Die Hölle,El Infierno
+DEEPHELL,The Deep Hell,Hluboké Peklo,The Deep Hell,Die tiefe Hölle,El Infierno Profundo
+LOSTHELL,The Lost Hell,Ztracené peklo,The Lost Hell,Die verlorene Hölle,El Infierno Perdido
+MIDDLEHEAVEN,Middle Heaven,Střední nebe,Middle Heaven,Mittlerer Himmel,El Cielo Medio
 PLUSLEVELS,Plus Levels:,Plusové levely:,Plus Levels:,Plus-Level:,Niveles Plus:
 FINALE,Final Level!,Finální level!,Final Level!,Letztes Level!,¡Nivel final!
 PAUSE_MENU,Pause Menu,Pauza,Pause Menu,Pause-Menü,Menú de pausa
-WIN_MENU,You Win!,Vyhrál jsi!,You Win!,Sie gewinnen!,¡Tú ganas!
+WIN_MENU,You Win!,Vyhrál jsi!,You Win!,Sie gewinnen!,¡Has ganado!
 MESSAGE_LEVEL7_1,"This is just the 
 begin it will 
 be worse I promise","Tohle je jen
@@ -102,21 +102,21 @@ Bude to horší","This is just the
 begin it will 
 be worse I promise","Das ist genau das 
 Es wird beginnen 
-Es wird schlimmer, das verspreche ich","Este es solo el 
-comenzará lo hará 
-ser peor lo prometo"
-MESSAGE_LEVEL7_2,The hell begins,Peklo začíná,The hell begins,Die Hölle beginnt,el infierno comienza
-OK_BUTTON,Ok,Ok,Ok,OK,De acuerdo
+Es wird schlimmer, das verspreche ich","Esto es solo el
+principio; irá a peor,
+te lo prometo"
+MESSAGE_LEVEL7_2,The hell begins,Peklo začíná,The hell begins,Die Hölle beginnt,El infierno comienza
+OK_BUTTON,Ok,Ok,Ok,OK,Vale
 SITE_NO,Website not available,Stránka nedostupná,Website not available,Website nicht verfügbar,Sitio web no disponible
 WEBSITE_NOT_AVAILABLE,"Website is not available.
 Sorry for the inconvenience","Stránka není dostupná
 Omlouváme se","Website is not available.
 Sorry for the inconvenience","Website ist nicht verfügbar.
 Entschuldigen Sie die Unannehmlichkeiten","El sitio web no está disponible.
-Lo siento por los inconvenientes ocasionados"
-LEVEL_27_TEXT_1,Activate orb,Akttivuj orb,Activate orb,Kugel aktivieren,Activar orbe
-LEVEL_28_DIALOG_1,Oh hi new guy!,Čau nový týpku,Oh hi new guy!,Oh hallo Neuer!,¡Hola chico nuevo!
-LEVEL_28_TEXT_1,Rules,Pravdila,Rules,Regeln,Normas
+Perdón por las molestias"
+LEVEL_27_TEXT_1,Activate orb,Akttivuj orb,Activate orb,Kugel aktivieren,Activar el orbe
+LEVEL_28_DIALOG_1,Oh hi new guy!,Čau nový týpku,Oh hi new guy!,Oh hallo Neuer!,"¡Hola, novato!"
+LEVEL_28_TEXT_1,Rules,Pravdila,Rules,Regeln,Reglas
 LEVEL_28_TEXT_2,"1. All cities must have a
 devil poster
 2. No escaping hell
@@ -143,8 +143,8 @@ Hölle
 4. Du musst das anbeten
 Teufel 10 Mal am Tag","1. Todas las ciudades deben tener un
 cartel del diablo
-2. No hay escapatoria del infierno
-3. No te quejes
+2. No se puede escapar del infierno
+3. Nada de quejarse del
 infierno
 4. Debes adorar al
 diablo 10 veces al día"
@@ -157,9 +157,9 @@ LEVEL_28_TEXT_8(1),Room 1,Místnost 1,Room 1,Raum 1,Habitación 1
 LEVEL_28_TEXT_8(2),Room 2,Místnost 2,Room 2,Raum 2,Habitación 2
 LEVEL_28_TEXT_8(3),Room 3,Místnost 3,Room 3,Raum 3,Habitación 3
 LEVEL_28_TEXT_8(4),Room 4,Místnost 4,Room 4,Raum 4,Habitación 4
-LEVEL_28_TEXT_8(5),Room 5,Místnost 5,Room 5,Raum 5,Sala 5
-LEVEL_28_TEXT_8(6),Room 6,Místnost 6,Room 6,Raum 6,Sala 6
-LEVEL_28_TEXT_8(7),Room 7,Místnost 7,Room 7,Raum 7,Sala 7
+LEVEL_28_TEXT_8(5),Room 5,Místnost 5,Room 5,Raum 5,Habitación 5
+LEVEL_28_TEXT_8(6),Room 6,Místnost 6,Room 6,Raum 6,Habitación 6
+LEVEL_28_TEXT_8(7),Room 7,Místnost 7,Room 7,Raum 7,Habitación 7
 LEVEL_28_TEXT_9,"Wait for a doctor to
 clear obstacles or
 clear them if you dare","Počkejte, až lékař
@@ -168,10 +168,10 @@ je přeskočte","Wait for a doctor to
 clear obstacles or
 clear them if you dare","Warten Sie auf einen Arzt
 klare Hindernisse oder
-Räum sie auf, wenn du dich traust","Espere a que un médico
-obstáculos claros o
-límpialos si te atreves"
-LEVEL_28_DIALOG_2,Get out I am busy.,Vypadni. Dělám práci,Get out I am busy.,"Geh raus, ich bin beschäftigt.","Sal, estoy ocupado."
+Räum sie auf, wenn du dich traust","Espera a que un médico
+retire los obstáculos o
+retíralos tú si te atreves"
+LEVEL_28_DIALOG_2,Get out I am busy.,Vypadni. Dělám práci,Get out I am busy.,"Geh raus, ich bin beschäftigt.","Vete, estoy ocupado."
 LEVEL_34_TEXT_1,"The Deep Hell is 
 up 10451.0 pixels
 Above","Hluboké Peklol je 
@@ -180,10 +180,10 @@ Nahoře","The Deep Hell is
 up 10451.0 pixels
 Above","Die tiefe Hölle ist 
 bis 10451,0 Pixel
-Oben","El infierno profundo es 
-hasta 10451,0 píxeles
-arriba"
-LEVEL_34_TEXT_2,keep going :D,jdi dál :D,keep going :D,mach weiter :D,sigue adelante :D
+Oben","El Infierno Profundo está
+10 451,0 píxeles
+más arriba"
+LEVEL_34_TEXT_2,keep going :D,jdi dál :D,keep going :D,mach weiter :D,Sigue adelante :D
 MAP_TUTORIAL,"How to play: Click M to view
 the map then decide to what path
 to go","Jak hrát: Klikni M aby jsi viděl mapu  
@@ -191,9 +191,9 @@ Pak zijsti kterou cestou jít","How to play: Click M to view
 the map then decide to what path
 to go","Spielanleitung: Zum Ansehen auf M klicken
 Die Karte entscheidet dann, zu welchem Weg
-gehen","Cómo jugar: haz clic en M para ver
-el mapa luego decide hacia qué camino
-ir"
+gehen","Cómo jugar: pulsa M para ver
+el mapa y decide qué camino
+tomar"
 MAP_TUTORIAL_MOBILE,"How to play: Tap    to view
 the map then decide to what path
 to go","Jak hrát: Klikni ikonku mapy aby jsi viděl mapu  
@@ -201,18 +201,18 @@ Pak zijsti kterou cestou jít","How to play: Tap map icon to view
 the map then decide to what path
 to go","Spielanleitung: Zum Ansehen antippen
 Die Karte entscheidet dann, zu welchem Weg
-gehen","Cómo jugar: toca para ver
-el mapa luego decide hacia qué camino
-ir"
+gehen","Cómo jugar: toca el icono del mapa para ver
+el mapa y decide qué camino
+tomar"
 LEVEL_35_DIALOG_1(1),Why are you trying to escape hell?,Proč se snažíš dostat z pekla?,Why are you trying to escape hell?,"Warum versuchst du, der Hölle zu entkommen?",¿Por qué intentas escapar del infierno?
-LEVEL_35_DIALOG_1(2),Wait so we sent you here by accdent?,Počkej tebe jsme tě jsem dali omylem?,Wait so we sent you here by accdent?,"Warten Sie, also haben wir Sie versehentlich hierher geschickt?","Espera, ¿te enviamos aquí por accidente?"
-LEVEL_35_DIALOG_1(3),Our bad sorry you can now continue,Naše chyba můžeš dál pokračovat,Our bad sorry you can now continue,"Es tut uns leid, dass Sie jetzt fortfahren können","Lo siento mucho, ahora puedes continuar."
+LEVEL_35_DIALOG_1(2),Wait so we sent you here by accdent?,Počkej tebe jsme tě jsem dali omylem?,Wait so we sent you here by accdent?,"Warten Sie, also haben wir Sie versehentlich hierher geschickt?","Espera, ¿te mandamos aquí por error?"
+LEVEL_35_DIALOG_1(3),Our bad sorry you can now continue,Naše chyba můžeš dál pokračovat,Our bad sorry you can now continue,"Es tut uns leid, dass Sie jetzt fortfahren können","Perdón, fue un error. Puedes seguir."
 LEVEL_35_TEXT_1,Castle ,Hrad,Castle ,Schloss,Castillo
 LEVEL_35_DIALOG_2,You just saw the devil?!,Ty jsi viděl ďábla?!,You just saw the devil?!,Du hast gerade den Teufel gesehen?!,¿Acabas de ver al diablo?
 LEVEL_35_TEXT_2,Café,Kavárna,Café,Cafe,Cafetería
-LEVEL_35_DIALOG_3,WE GOT YOU!,MÁME TĚ!,WE GOT YOU!,WIR HABEN SIE!,¡TE TENEMOS!
+LEVEL_35_DIALOG_3,WE GOT YOU!,MÁME TĚ!,WE GOT YOU!,WIR HABEN SIE!,¡Te atrapamos!
 LEVEL_35_DIALOG_4,Good luck!,Hodně štěstí!,Good luck!,Viel Glück!,¡Buena suerte!
-LEVEL_35_TEXT_3,Hard but shorter path,Těžší ale kratší cesta,Hard but shorter path,"Harter, aber kürzerer Weg",Camino duro pero más corto
+LEVEL_35_TEXT_3,Hard but shorter path,Těžší ale kratší cesta,Hard but shorter path,"Harter, aber kürzerer Weg",Camino difícil pero más corto
 BOSSFIGHT_DEATH,"This bossfight is really really
 hard but you do not need to beat it to continue
 Continue or try again","Tento souboj je velmi
@@ -221,42 +221,42 @@ Pokračuješ nebo zkusíš znova?","This bossfight is really really
 hard but you do not need to beat it to continue
 Continue or try again","Dieser Bosskampf ist wirklich wirklich
 hart, aber Sie müssen es nicht schlagen, um fortzufahren
-Fahren Sie fort oder versuchen Sie es erneut","Esta pelea de jefes es realmente muy
-Difícil pero no necesitas superarlo para continuar.
-Continuar o intentarlo de nuevo"
+Fahren Sie fort oder versuchen Sie es erneut","Esta pelea contra el jefe es muy,
+muy difícil, pero no tienes que superarla para seguir.
+¿Seguir o intentarlo de nuevo?"
 CONTINUE_BUTTON,Continue,Pokračovat,Continue,Weitermachen,Continuar
-TRYAGAIN_BUTTON,Try again,Zkus zase,Try again,Versuchen Sie es erneut,Intentar otra vez
+TRYAGAIN_BUTTON,Try again,Zkus zase,Try again,Versuchen Sie es erneut,Intentarlo de nuevo
 LOSE_DIALOG1,"Why did you swoon them
 They were sent here by accident","Proč jsi ho dal do bezvědomí.
 Oni tu jsou omylem","Why did you swoon them
 They were sent here by accident","Warum hast du sie in Ohnmacht fallen lassen?
-Sie wurden zufällig hierher geschickt","¿Por qué los desmayaste?
-Fueron enviados aquí por accidente."
-LOSE_DIALOG2,I'm sorry boss I did not know,Promiň šéfe já nevěděl,I'm sorry boss I did not know,"Es tut mir leid, Chef, ich wusste es nicht",lo siento jefe no lo sabia
+Sie wurden zufällig hierher geschickt","¿Por qué los dejaste inconscientes?
+Los enviaron aquí por accidente."
+LOSE_DIALOG2,I'm sorry boss I did not know,Promiň šéfe já nevěděl,I'm sorry boss I did not know,"Es tut mir leid, Chef, ich wusste es nicht","Perdón, jefe, no lo sabía."
 LOSE_DIALOG3,Now go heal them!,Teď ho oživ!,Now go heal them!,Jetzt geh und heile sie!,¡Ahora ve a curarlos!
 WIN_DIALOG1,"You are strong. I am tired
 of sending obstacles onto you","Jsi silný. Už mě unavuje
 Posílání překážek na tebe","You are strong. I am tired
 of sending obsticles onto you","Du bist stark. Ich bin müde
-Hindernisse auf dich zu schicken","Eres fuerte. estoy cansado
-de enviarte obstáculos"
-WIN_DIALOG2,So you know what? You win,Takže víš co? Vyhráváš,So you know what? You win,Weißt du was? Du gewinnst,¿Entonces sabes qué? tu ganas
+Hindernisse auf dich zu schicken","Eres fuerte. Estoy cansado
+de ponerte obstáculos."
+WIN_DIALOG2,So you know what? You win,Takže víš co? Vyhráváš,So you know what? You win,Weißt du was? Du gewinnst,¿Sabes qué? Has ganado.
 WIN_DIALOG3,"You know because you actually
 won here is a skip ticket you might need it","Víš co protože si vyhrál
 Tady je přeskakovací ticket budeš ho potřebovat","You know because you actually
 won here is a skip ticket you might need it","Du weißt es, weil du es tatsächlich tust
-Hier gewonnen ist ein Skip-Ticket, das Sie vielleicht brauchen","Lo sabes porque en realidad
-Ganado aquí es un boleto saltado, es posible que lo necesites."
+Hier gewonnen ist ein Skip-Ticket, das Sie vielleicht brauchen","Ya que has ganado,
+aquí tienes un pase de salto; puede que lo necesites"
 HEAVEN_SIGN,"The 
 Heaven",Nebe,"The 
 Heaven","Die 
-Himmel","el 
-cielo"
+Himmel","El
+Cielo"
 HEAVEN_SIGN2,"The middle
 Heaven",Střední nebe,"The middle
 Heaven","Die Mitte
-Himmel","el medio
-cielo"
+Himmel","El
+Cielo Medio"
 CONTINUED,To be continued,pokračování příště,To be continued,Fortgesetzt werden,Continuará
 CREDITS,"A game by Purple Controller
 
@@ -807,7 +807,7 @@ Danke fürs Spielen!","Un juego de Purple Controller
 
 
 Desarrolladores principales: AramCZ
-(También conocido como Aram)
+(también conocido como Aram)
 
 
 
@@ -823,7 +823,7 @@ Programadores: AramCZ
 
 
 
-Arte: Por AramCZ en Piskel 
+Arte: AramCZ en Piskel
 
 
 
@@ -846,25 +846,24 @@ Carteles:
 
 Música/Canciones:
 
-El tema del infierno: Ciudad del desierto
-por Kevin Macleod
-El tema del infierno profundo: 
-comadreja intrigante de kevin
-macleod
-Tema de nivel 35: Asesinos
-por kevin macleod
-Tema del infierno perdido: Caballero profano 
-por Kevin Macleod
-Música de jefe: batalla de jefe por audio
-guardián en pixabay
-madera de camping 
-letrina inquietante ambiente aireado
- en receptáculo de mierda 
-part1 drone de viento hueco por
+Tema de El Infierno: Desert City
+de Kevin MacLeod
+Tema de El Infierno Profundo:
+Scheming Weasel de Kevin
+MacLeod
+Tema del nivel 35: Killers
+de Kevin MacLeod
+Tema de El Infierno Perdido: Unholy Knight
+de Kevin MacLeod
+Música del jefe: Boss Battle de Audio
+Keeper en Pixabay
+campground wood
+outhouse haunting airy ambience
+ in sh** receptacle
+part1 hollow wind drone de
 kyles en freesound.org
-Créditos Canción: Desmeon -
- gato infernal
- 
+Canción de los créditos: Desmeon -
+ Hellcat
 
 
 
@@ -878,7 +877,7 @@ Créditos Canción: Desmeon -
 
 
 Diseño de niveles:
-aramcz
+AramCZ
 
 
 
@@ -893,7 +892,7 @@ aramcz
 
 
 
-Testores de juego:
+Playtesters:
 LuckyNumChris
 
 
@@ -905,22 +904,22 @@ LuckyNumChris
 
 
 
-Agradecimiento especial: 
-Sagas de píxeles para hacer esto
-texto simbólico de fuente genial
+Agradecimientos especiales:
+Pixel Sagas por crear esta
+fuente tan chula, Symtext
 pixelsagas.com
-todos mis jugadores de prueba
-la fundación godot
-Pantalla inteligente para hacer
-La gente piensa que Hell Jump es
+todos mis playtesters
+The Godot Foundation
+SmartScreen por hacer que la
+gente piense que Hell Jump es
 un virus
-Wolfyxon por hacer el
-Complemento Godottogether
-cherttov por hacer el
-complemento de lista de tareas pendientes
-mi unidad flash para guardar el
+Wolfyxon por crear el
+plugin GodotTogether
+cherttov por crear el
+plugin de lista de tareas
+mi memoria USB por guardar el
 código fuente
-Cengiz para el complemento admob
+Cengiz por el plugin de AdMob
 
 
 
@@ -932,9 +931,10 @@ Cengiz para el complemento admob
 
 
 
-¡Gracias por jugar!"
+¡Gracias por jugar!
+"
 BYARAMCZ,By: AramCZ,,By: AramCZ,Von: AramCZ,Por: AramCZ
-BYIHATETUESDAYS,By: I Hate tuesdays,,By: I Hate tuesdays,Von: Ich hasse Dienstage,Por: Odio los martes
+BYIHATETUESDAYS,By: I Hate tuesdays,,By: I Hate tuesdays,Von: Ich hasse Dienstage,Por: I Hate Tuesdays
 MAINMENU,Main Menu,Hlavní Menu,Main Menu,Hauptmenü,Menú principal
 ENDTHANKING,"Thank you for playing Hell Jump
 
@@ -976,17 +976,17 @@ wie dir das Spiel gefallen hat
 Kapitel 4 kommt bald
 
 Und noch einmal vielen Dank fürs Spielen
-Höllensprung","Gracias por jugar Hell Jump.
+Höllensprung","Gracias por jugar a Hell Jump
 
-Si disfrutaste Hell Jump, deja una reseña en itch io reviews
-o comentarios sobre juegos
-o simplemente etiqueta a @HellJumpGame en Twitter y cuéntanos
-como disfrutaste el juego
+Si te ha gustado Hell Jump, deja una reseña en itch.io
+o un comentario en Game Jolt
+o etiqueta a @HellJumpGame en Twitter y cuéntanos
+qué te ha parecido el juego
 
-El capítulo 4 próximamente
+El capítulo 4, próximamente
 
-Y una vez más gracias por jugar.
-Salto del infierno"
+Y una vez más, gracias por jugar a
+Hell Jump"
 STORY,"You are a red cube and an orange 
 cube was making bad stuff. Well
 bad for you the hell
@@ -1007,11 +1007,10 @@ Cube hat schlechte Sachen gemacht. Nun ja
 verdammt schlecht für dich
 nahm dich stattdessen mit, weil sie 
 Ich dachte, du wärst der Orangene. 
-Ihre Mission: Raus aus der Hölle","Eres un cubo rojo y una naranja. 
-El cubo estaba haciendo cosas malas. Bueno
-mal por ti carajo
-te tomó a ti porque ellos 
-Pensé que eres el naranja. 
+Ihre Mission: Raus aus der Hölle","Eres un cubo rojo y un cubo naranja
+estaba haciendo cosas malas. Por mala suerte, el infierno
+te llevó a ti porque
+creyeron que eras el naranja.
 Tu misión: salir del infierno"
 HOWTOPLAY,"How to play: You move right by 
 pressing right or D. You move left by
@@ -1025,10 +1024,10 @@ pressing   or A. You jump by
 pressing space,   oR W","Spielanleitung: Man bewegt sich direkt vorbei 
 Drücken Sie rechts oder D. Sie bewegen sich nach links
 Drücken Sie links oder A. Sie springen vorbei
-Drücken Sie die Leertaste, oben oder W","Cómo jugar: Te mueves hacia la derecha 
-presionando derecha o D. Te mueves hacia la izquierda
-presionando izquierda o A. Saltas por
-presionando espacio, arriba o W"
+Drücken Sie die Leertaste, oben oder W","Cómo jugar: te mueves a la derecha
+pulsando la flecha derecha o D. Te mueves a la izquierda
+pulsando la flecha izquierda o A. Saltas
+pulsando espacio, la flecha arriba o W"
 HOWTODASH,"How to play: Dash by using S or
 Down. Dash boosts you a
 bit further. You can dash on the
@@ -1041,10 +1040,10 @@ bit further. You can dash on the
 ground or midair. Now try","Spielanleitung: Sprinten Sie mit S oder
 Runter. Dash steigert dich a
 etwas weiter. Sie können weiter rennen
-am Boden oder in der Luft. Versuchen Sie es jetzt","Cómo jugar: Dash usando S o
-Abajo. Dash te impulsa un
-un poco más lejos. Puedes correr sobre el
-suelo o en el aire. Ahora intenta"
+am Boden oder in der Luft. Versuchen Sie es jetzt","Cómo jugar: haz un dash con S o
+la flecha abajo. El dash te impulsa un
+poco más lejos. Puedes hacerlo en el
+suelo o en el aire. Ahora inténtalo."
 STORY2,"You fell through a fake bridge
 straight into the Deep Hell. The 
 heat is unbearable but you can't 
@@ -1066,61 +1065,61 @@ Hitze ist unerträglich, aber das geht nicht
 sogar noch sprinten. Jeder Teil von
 du willst aufgeben. Aber das wirst du nicht
 Ihre Mission: Entkommen Sie der tiefen Hölle.","Caíste por un puente falso
-Directo al Infierno Profundo. el 
-el calor es insoportable pero no se puede 
-incluso correr más. Cada parte de
-quieres rendirte. Pero no lo harás
-Tu misión: escapar del infierno profundo."
+directo al Infierno Profundo. El
+calor es insoportable y ya ni siquiera
+puedes hacer dash. Todo tu ser
+quiere rendirse. Pero no lo harás.
+Tu misión: escapar del Infierno Profundo."
 STORY3,"Finally it's not so hot and you
 have the ability to dash again","Konečně není takové horko
 A máš funkci dash zpět","Finally it's not so hot and you
 have the ability to dash again","Endlich ist es nicht mehr so heiß und du
-die Fähigkeit haben, erneut zu rennen","Finalmente no hace tanto calor y tú
-tener la capacidad de correr de nuevo"
+die Fähigkeit haben, erneut zu rennen","Por fin no hace tanto calor y
+puedes hacer dash otra vez"
 UPDATE_BUTTON,NEW VERSION AVAILABLE!,NOVÁ VERZE DOSTUPNÁ!,NEW VERSION AVAILABLE!,NEUE VERSION VERFÜGBAR!,¡NUEVA VERSIÓN DISPONIBLE!
 hell_jump_achievement_title,Welcome!,Vítejte!,Welcome!,Willkommen!,¡Bienvenido!
 hell_jump_achievement_desc,Thank You For Playing Hell Jump!,Děkujeme že jste si zahráli Hell Jump,Thank You For Playing Hell Jump!,"Vielen Dank, dass Sie Hell Jump gespielt haben!",¡Gracias por jugar Hell Jump!
 hell_complete_achievement_title,The Easy Thing,Jednoduchá věc,The Easy Thing,Die einfache Sache,Lo fácil
-hell_complete_achievement_desc,Complete Chapter 1 The Hell.,Dokonči kapitolu 1 Peklo,Complete Chapter 1 The Hell.,Schließe Kapitel 1 „Die Hölle“ ab.,Completa el Capítulo 1 El infierno.
+hell_complete_achievement_desc,Complete Chapter 1 The Hell.,Dokonči kapitolu 1 Peklo,Complete Chapter 1 The Hell.,Schließe Kapitel 1 „Die Hölle“ ab.,Completa el capítulo 1: El Infierno.
 deep_hell_complete_achievement_title,The Hot Area,Ta horká část,The Hot Area,Die heiße Gegend,La zona caliente
-deep_hell_complete_achievement_desc,Complete Chapter 2 The Deep Hell.,Dokonči kapitolu 2 Hluboké peklo,Complete Chapter 2 The Deep Hell.,Schließe Kapitel 2 „Die tiefe Hölle“ ab.,Completa el Capítulo 2 El infierno profundo.
-lost_hell_complete_title,Conquerer Of The Entire Hell,Dobyvatel celého pekla,Conquerer Of The Entire Hell,Eroberer der gesamten Hölle,Conquistador de todo el infierno
-lost_hell_complete_desc,Complete Chapter 3 The Lost Hell.,Dokonči kapitolu 3 Hluboké peklo,Complete Chapter 3 The Lost Hell.,Schließe Kapitel 3 „Die verlorene Hölle“ ab.,Completa el Capítulo 3 El infierno perdido.
-hell_plus_complete_title,The Less Easier Thing,Méně jednoduchá věc,The Less Easier Thing,Die weniger einfache Sache,Lo menos fácil
-hell_plus_complete_desc,Complete all The Hell plus levels.,Dokonči všchny plus levely v pekle,Complete all The Hell plus levels.,Schließe alle „The Hell Plus“-Level ab.,Completa todos los niveles de The Hell plus.
-deep_hell_plus_complete_title,Melting,Tání,Melting,Schmelzen,Fusión
-deep_hell_plus_complete_desc,Complete all The Deep Hell plus levels.,Dokonči všchny plus levely v hlubokém pekle,Complete all The Deep Hell plus levels.,Schließe alle „The Deep Hell Plus“-Level ab.,Completa todos los niveles de The Deep Hell plus.
-jumps50_title,You'll Do a Lot More,Uděláš jich více,You'll Do a Lot More,Sie werden noch viel mehr tun,Harás mucho más
+deep_hell_complete_achievement_desc,Complete Chapter 2 The Deep Hell.,Dokonči kapitolu 2 Hluboké peklo,Complete Chapter 2 The Deep Hell.,Schließe Kapitel 2 „Die tiefe Hölle“ ab.,Completa el capítulo 2: El Infierno Profundo.
+lost_hell_complete_title,Conquerer Of The Entire Hell,Dobyvatel celého pekla,Conquerer Of The Entire Hell,Eroberer der gesamten Hölle,Conquistador de todo el Infierno
+lost_hell_complete_desc,Complete Chapter 3 The Lost Hell.,Dokonči kapitolu 3 Hluboké peklo,Complete Chapter 3 The Lost Hell.,Schließe Kapitel 3 „Die verlorene Hölle“ ab.,Completa el capítulo 3: El Infierno Perdido.
+hell_plus_complete_title,The Less Easier Thing,Méně jednoduchá věc,The Less Easier Thing,Die weniger einfache Sache,Lo no tan fácil
+hell_plus_complete_desc,Complete all The Hell plus levels.,Dokonči všchny plus levely v pekle,Complete all The Hell plus levels.,Schließe alle „The Hell Plus“-Level ab.,Completa todos los niveles Plus de El Infierno.
+deep_hell_plus_complete_title,Melting,Tání,Melting,Schmelzen,Fundiéndote
+deep_hell_plus_complete_desc,Complete all The Deep Hell plus levels.,Dokonči všchny plus levely v hlubokém pekle,Complete all The Deep Hell plus levels.,Schließe alle „The Deep Hell Plus“-Level ab.,Completa todos los niveles Plus de El Infierno Profundo.
+jumps50_title,You'll Do a Lot More,Uděláš jich více,You'll Do a Lot More,Sie werden noch viel mehr tun,Harás muchos más
 jumps50_desc,Jump 50 times.,Skoč 50x,Jump 50 times.,Springe 50 Mal.,Salta 50 veces.
 AD_TITLE,Ads,Reklamy,Ads,Anzeigen,Anuncios
-SUPPORT_BUTTON,Watch an ad,Podívejte se na reklamu,Watch an ad,Sehen Sie sich eine Anzeige an,ver un anuncio
-AD_NOT_LOADED,Ad not loaded yet!,Reklama se nenačetla!,Ad not loaded yet!,Anzeige noch nicht geladen!,¡Anuncio no cargado aún!
+SUPPORT_BUTTON,Watch an ad,Podívejte se na reklamu,Watch an ad,Sehen Sie sich eine Anzeige an,Ver un anuncio
+AD_NOT_LOADED,Ad not loaded yet!,Reklama se nenačetla!,Ad not loaded yet!,Anzeige noch nicht geladen!,¡El anuncio aún no se ha cargado!
 jumps500_title,Jumper,Skákač,Jumper,Jumper,Saltador
 jumps500_desc,Jump 500 times.,Skoč 500x,Jump 500 times.,Springe 500 Mal.,Salta 500 veces.
 Jumps_1000_title,Jump King,Král skákání,Jump King,Sprungkönig,Rey del salto
-jumps_1000_desc,Jump 1 000 times.,Skoč 1 000x,Jump 1 000 times.,Springe 1.000 Mal.,Salta 1.000 veces.
-Jumps_10000_title,JUMP GOD!!!,BŮH SKÁKÁNÍ!,JUMP GOD!!!,SPRING GOTT!!!,¡¡¡SALTA DIOS!!!
+jumps_1000_desc,Jump 1 000 times.,Skoč 1 000x,Jump 1 000 times.,Springe 1.000 Mal.,Salta 1 000 veces.
+Jumps_10000_title,JUMP GOD!!!,BŮH SKÁKÁNÍ!,JUMP GOD!!!,SPRING GOTT!!!,¡¡¡DIOS DEL SALTO!!!
 Jumps_10000_desc,Jump 10 000 times.,Skoč 10 000x,Jump 10 000 times.,Springe 10.000 Mal.,Salta 10 000 veces.
 deaths_50_title,N00B,N00BÁK,N00B,N00B,N00B
 deaths_50_desc,Die 50 times.,Umři 50x,Die 50 times.,Stirb 50 Mal.,Muere 50 veces.
-deaths_500_title,This Is A Hell What Did You Expect?,Toto je peklo co jste čekali?,This Is A Hell What Did You Expect?,Das ist die Hölle. Was hast du erwartet?,Esto es un infierno ¿Qué esperabas?
+deaths_500_title,This Is A Hell What Did You Expect?,Toto je peklo co jste čekali?,This Is A Hell What Did You Expect?,Das ist die Hölle. Was hast du erwartet?,"Esto es el infierno, ¿qué esperabas?"
 deaths_500_desc,Die 500 times.,Umři 500x.,Die 500 times.,Stirb 500 Mal.,Muere 500 veces.
 deaths_1000_title,Dier,Umíráč,Dier,Dier,Dier
-deaths_1000_desc,Die 1 000 times.,Umři 1 000x,Die 1 000 times.,Stirb 1.000 Mal.,Muere 1.000 veces.
-boss_complete_title,True Gamer,Pravej Gejmr,True Gamer,Wahrer Gamer,verdadero jugador
+deaths_1000_desc,Die 1 000 times.,Umři 1 000x,Die 1 000 times.,Stirb 1.000 Mal.,Muere 1 000 veces.
+boss_complete_title,True Gamer,Pravej Gejmr,True Gamer,Wahrer Gamer,Verdadero jugador
 boss_complete_desc,Defeat ShadowGuy in Level 35.,Pokoř ShadowGuy v levelu 35,Defeat ShadowGuy in Level 35.,Besiege ShadowGuy in Level 35.,Derrota a ShadowGuy en el nivel 35.
-easteregg_level12,you went the wrong path idiot,Šel jsi špatnou cestou idiote,you went the wrong path idiot,"Du bist den falschen Weg gegangen, Idiot",fuiste por el camino equivocado idiota
+easteregg_level12,you went the wrong path idiot,Šel jsi špatnou cestou idiote,you went the wrong path idiot,"Du bist den falschen Weg gegangen, Idiot","Fuiste por el camino equivocado, idiota"
 wrong_path_title,Wrong Path,Špatná cesta,Wrong Path,Falscher Weg,Camino equivocado
 wrong_path_desc,A secret is required to unlock this achievement,Tajemství je požadováno aby jsi tento úspěch odemknul,A secret is required to unlock this achievement,"Um diesen Erfolg freizuschalten, ist ein Geheimnis erforderlich",Se requiere un secreto para desbloquear este logro.
 CODES,"Type codes to get bonus levels
 (All letters must be uppercase and with no spaces)","Zadejte kódy a získejte bonusové úrovně
 (Všechna písmena musí být velká a bez mezer)","Type codes to get bonus levels
 (All letters must be uppercase and with no spaces)","Geben Sie Codes ein, um Bonuslevel zu erhalten
-(Alle Buchstaben müssen in Großbuchstaben geschrieben sein und dürfen keine Leerzeichen enthalten.)","Escriba códigos para obtener niveles de bonificación
-(Todas las letras deben estar en mayúsculas y sin espacios)"
-SUBMIT_BUTTON,Submit,Potvrdit,Submit,Einreichen,Entregar
+(Alle Buchstaben müssen in Großbuchstaben geschrieben sein und dürfen keine Leerzeichen enthalten.)","Escribe códigos para obtener niveles extra
+(Todas las letras en mayúscula y sin espacios)"
+SUBMIT_BUTTON,Submit,Potvrdit,Submit,Einreichen,Enviar
 INCORRECT,Incorrect,Špatně,Incorrect,Falsch,Incorrecto
-MORECODES,How to get codes?,Jak dostat kódy?,How to get codes?,Wie bekomme ich Codes?,¿Cómo obtener códigos?
+MORECODES,How to get codes?,Jak dostat kódy?,How to get codes?,Wie bekomme ich Codes?,¿Cómo consigo códigos?
 TUTORIALHOWTOGETMORELEVELS,"Follow these accounts, where bonus codes
  are occasionally posted:
 
@@ -1145,21 +1144,21 @@ know when a new code will appear.","Folgen Sie diesen Konten, wo Bonuscodes vorh
 Twitter/X: @PurplController, @HellJumpGame
 Bluesky: @AramCZdev.github.io
 Halten Sie Ausschau nach neuen Beiträgen. Du nie 
-wissen, wann ein neuer Code erscheint.","Siga estas cuentas, donde los códigos de bonificación
- ocasionalmente se publican:
+wissen, wann ein neuer Code erscheint.","Sigue estas cuentas, donde a veces
+se publican códigos extra:
 
 Twitter/X: @PurplController, @HellJumpGame
-Cielo azul: @AramCZdev.github.io
-Esté atento a nuevas publicaciones. tu nunca 
-saber cuándo aparecerá un nuevo código."
-JUMPSTART,Jump to start,Skočte,Jump to start,Zum Anfang springen,Saltar para empezar
-STEPHERE,Step here to win,Stoupněte sem pro výhru,Step here to win,"Treten Sie hierher, um zu gewinnen",Paso aquí para ganar
+Bluesky: @AramCZdev.github.io
+Estate atento a las novedades. Nunca
+sabes cuándo aparecerá un código nuevo."
+JUMPSTART,Jump to start,Skočte,Jump to start,Zum Anfang springen,Salta para empezar
+STEPHERE,Step here to win,Stoupněte sem pro výhru,Step here to win,"Treten Sie hierher, um zu gewinnen",Ponte aquí para ganar
 UNLOCKEDACH,Achievement Unlocked!,Úspěch Odemčen!,Achievement Unlocked!,Erfolg freigeschaltet!,¡Logro desbloqueado!
-TYPE_HERE,Type Here,Napsat sem,Type Here,Geben Sie hier ein,Escriba aquí
+TYPE_HERE,Type Here,Napsat sem,Type Here,Geben Sie hier ein,Escribe aquí
 LOADING_TEXT,Loading…,Načítání,Loading…,Laden…,Cargando…
-DEV_SETTINGS,Developer settings,Vývojářské nastavení,Developer settings,Entwicklereinstellungen,Configuración de desarrollador
+DEV_SETTINGS,Developer settings,Vývojářské nastavení,Developer settings,Entwicklereinstellungen,Ajustes de desarrollador
 IMPROVE_PHYSICS,Improved physics (experimental),Vylepšená fyzika (Experimentální),Improved physics (experimental),Verbesserte Physik (experimentell),Física mejorada (experimental)
-NO_DEATH,No death run,Kolo bez umření,No death run,Kein Todeslauf,Sin carrera de la muerte
+NO_DEATH,No death run,Kolo bez umření,No death run,Kein Todeslauf,Partida sin morir
 NO_DEATH_DESC,"This challenge is only for the
 real gamers. You complete a
 chapter without dying once","Tato výzva je pouze pro
@@ -1168,26 +1167,26 @@ Pitolu bez umření.","This challenge is only for the
 real gamers. You complete a
 chapter without dying once","Diese Herausforderung ist nur für die
 echte Gamer. Du vervollständigst a
-Kapitel, ohne einmal zu sterben","Este desafío es sólo para el
-jugadores reales. Completas un
-capitulo sin morir una vez"
-START,Start,Start,Start,Start,Comenzar
+Kapitel, ohne einmal zu sterben","Este reto es solo para los
+jugadores de verdad. Completa un
+capítulo sin morir ni una vez"
+START,Start,Start,Start,Start,Empezar
 DONOT,Do not,Ne,Do not,Nicht,No
 SIZE_WINDOW,Window size,Velikost okna,Window size,Fenstergröße,Tamaño de ventana
-STATS_BUTTON,Statistics,Statistiky,Statistics,Statistiken,Estadística
+STATS_BUTTON,Statistics,Statistiky,Statistics,Statistiken,Estadísticas
 MORE_BUTTON,More,Více,More,Mehr,Más
-TOTAL_JUMPS,Total jumps: ,Celkový skoky:,Total jumps: ,Gesamtsprünge:,Saltos totales:
-TOTAL_DEATHS,Total deaths: ,Celkový smrti:,Total deaths: ,Gesamtzahl der Todesfälle:,Muertes totales:
-TOTAL_DASHES,Total dashes: ,Celkový dashing:,Total dashes: ,Gesamtzahl der Striche:,Guiones totales:
-TOTAL_COMPLETES,Total level completes: ,Celkový dokončení levelů: ,Total completes: ,Gesamtlevel abgeschlossen:,Nivel total completado:
+TOTAL_JUMPS,Total jumps: ,Celkový skoky:,Total jumps: ,Gesamtsprünge:,Saltos totales: 
+TOTAL_DEATHS,Total deaths: ,Celkový smrti:,Total deaths: ,Gesamtzahl der Todesfälle:,Muertes totales: 
+TOTAL_DASHES,Total dashes: ,Celkový dashing:,Total dashes: ,Gesamtzahl der Striche:,Dashes totales: 
+TOTAL_COMPLETES,Total level completes: ,Celkový dokončení levelů: ,Total completes: ,Gesamtlevel abgeschlossen:,Niveles completados en total: 
 TRANSFER,"Transfer jumps/deaths 
 from old versions","Přenést skoky/smrti ze
 Starších verzí","Transfer jumps/deaths 
 from old versions","Übertragen Sie Sprünge/Todesfälle 
-aus alten Versionen","Transferir saltos/muertes 
+aus alten Versionen","Transfiere saltos/muertes
 de versiones antiguas"
-OG_title,OG player,Vracející se hrač,OG player,OG-Spieler,jugador original
-OG_desc,Transfer your stats from an older version,Převeď statistiky ze starší verze,Transfer your stats from an older version,Übertragen Sie Ihre Statistiken von einer älteren Version,Transfiere tus estadísticas desde una versión anterior
+OG_title,OG player,Vracející se hrač,OG player,OG-Spieler,Jugador OG
+OG_desc,Transfer your stats from an older version,Převeď statistiky ze starší verze,Transfer your stats from an older version,Übertragen Sie Ihre Statistiken von einer älteren Version,Transfiere tus estadísticas de una versión anterior
 ERR,Error,Chyba,Error,Fehler,Error
-ENABLE_DEV,Enable developer settings,Zapnout vývojářské nastavení,Enable developer settings,Entwicklereinstellungen aktivieren,Habilitar la configuración del desarrollador
+ENABLE_DEV,Enable developer settings,Zapnout vývojářské nastavení,Enable developer settings,Entwicklereinstellungen aktivieren,Activar los ajustes de desarrollador
 HOWTOPLAYROCK,Use arrow keys to play,Použij šipky aby jsi hrál,Use arrow keys to play,Benutzen Sie zum Spielen die Pfeiltasten,Usa las teclas de flecha para jugar.
