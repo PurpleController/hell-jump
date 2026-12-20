@@ -1,4 +1,4 @@
-Hell Jump Source Available License (HJSAL)
+Hell Jump Source Available License (LicenseRef-HJSAL)
 
 Version 1.1
 
