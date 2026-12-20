@@ -4,7 +4,7 @@
   <name>Hell Jump</name>
   <developer_name>Purple Controller</developer_name>
   <launchable type="desktop-id">com.purplecontroller.helljump.desktop</launchable>
-  <project_license>HJSAL 1.1</project_license>
+  <project_license>LicenseRef-HJSAL 1.1</project_license>
   <metadata_license>CC0-1.0</metadata_license>
   <summary>A hellish platformer</summary>
   <url type="homepage">https://purplecontroller.com/helljump</url>
